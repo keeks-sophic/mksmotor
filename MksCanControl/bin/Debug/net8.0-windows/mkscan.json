@@ -1,0 +1,22 @@
+{
+  "Slcan": {
+    "PortName": "COM7",
+    "SerialBaudRate": 115200,
+    "CanBitRateKbps": 500,
+    "SetBitRateOnConnect": true,
+    "CommandTimeoutMs": 1000
+  },
+  "Device": {
+    "CanId": 1,
+    "ExpectResponse": true
+  },
+  "Rs485": {
+    "PortName": "COM6",
+    "SerialBaudRate": 38400,
+    "CommandTimeoutMs": 1000
+  },
+  "Rs485Device": {
+    "SlaveAddress": 1,
+    "ExpectResponse": true
+  }
+}

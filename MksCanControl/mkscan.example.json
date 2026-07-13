@@ -1,0 +1,13 @@
+{
+  "slcan": {
+    "portName": "COM5",
+    "serialBaudRate": 115200,
+    "canBitRateKbps": 500,
+    "setBitRateOnConnect": true,
+    "commandTimeoutMs": 1000
+  },
+  "device": {
+    "canId": 1,
+    "expectResponse": true
+  }
+}
